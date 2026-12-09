@@ -1,0 +1,42 @@
+<section class="card form-card">
+    <div class="card-header">
+        <div>
+            <h1 class="card-title">{{form_title}}</h1>
+            <p class="card-subtitle">Masukkan detail buku dan pilih kategori yang sesuai.</p>
+        </div>
+    </div>
+
+    <form action="{{form_action}}" method="POST">
+        <div class="form-group">
+            <label for="judul">Judul Buku</label>
+            <input type="text" id="judul" name="judul" class="form-control" value="{{judul}}" required placeholder="Contoh: Clean Code">
+        </div>
+
+        <div class="form-group">
+            <label for="penulis">Penulis</label>
+            <input type="text" id="penulis" name="penulis" class="form-control" value="{{penulis}}" required placeholder="Contoh: Robert C. Martin">
+        </div>
+
+        <div class="form-group">
+            <label for="tahun_terbit">Tahun Terbit</label>
+            <input type="number" id="tahun_terbit" name="tahun_terbit" class="form-control" value="{{tahun_terbit}}" min="1900" max="2100" required>
+        </div>
+
+        <div class="form-group">
+            <label for="stok">Jumlah Stok</label>
+            <input type="number" id="stok" name="stok" class="form-control" value="{{stok}}" min="0" required>
+        </div>
+
+        <div class="form-group">
+            <label for="kategori_id">Kategori Buku</label>
+            <select id="kategori_id" name="kategori_id" class="form-control" required>
+                {{kategori_options}}
+            </select>
+        </div>
+
+        <div class="form-actions">
+            <button type="submit" class="btn btn-primary">{{submit_label}}</button>
+            <a href="index.php?entity=buku" class="btn btn-secondary">Batal</a>
+        </div>
+    </form>
+</section>

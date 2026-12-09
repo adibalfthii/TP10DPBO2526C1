@@ -1,0 +1,28 @@
+<section class="card">
+    <div class="card-header">
+        <div>
+            <h1 class="card-title">Daftar Transaksi Peminjaman</h1>
+            <p class="card-subtitle">Total transaksi tercatat: <strong>{{total_count}}</strong></p>
+        </div>
+        <a href="index.php?entity=peminjaman&action=create" class="btn btn-primary">+ Catat Peminjaman</a>
+    </div>
+
+    <div class="table-wrapper">
+        <table>
+            <thead>
+                <tr>
+                    <th>No</th>
+                    <th>Nama Anggota</th>
+                    <th>Judul Buku</th>
+                    <th>Tanggal Pinjam</th>
+                    <th>Tanggal Kembali</th>
+                    <th>Status</th>
+                    <th>Aksi</th>
+                </tr>
+            </thead>
+            <tbody>
+                {{rows}}
+            </tbody>
+        </table>
+    </div>
+</section>

@@ -1,0 +1,27 @@
+<section class="card">
+    <div class="card-header">
+        <div>
+            <h1 class="card-title">Daftar Anggota Perpustakaan</h1>
+            <p class="card-subtitle">Total anggota aktif: <strong>{{total_count}}</strong></p>
+        </div>
+        <a href="index.php?entity=anggota&action=create" class="btn btn-primary">+ Tambah Anggota</a>
+    </div>
+
+    <div class="table-wrapper">
+        <table>
+            <thead>
+                <tr>
+                    <th>No</th>
+                    <th>Nama Lengkap</th>
+                    <th>Email</th>
+                    <th>Telepon</th>
+                    <th>Alamat</th>
+                    <th>Aksi</th>
+                </tr>
+            </thead>
+            <tbody>
+                {{rows}}
+            </tbody>
+        </table>
+    </div>
+</section>

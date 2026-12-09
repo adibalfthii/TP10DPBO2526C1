@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{page_title}} - PustakaKita MVVM</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container navbar-inner">
+            <a href="index.php" class="brand">
+                <span class="brand-icon">&#128218;</span>
+                <span>PustakaKita</span>
+            </a>
+            <nav class="nav-links">
+                <a href="index.php?entity=peminjaman" class="nav-link {{active_peminjaman}}">Peminjaman</a>
+                <a href="index.php?entity=buku" class="nav-link {{active_buku}}">Buku</a>
+                <a href="index.php?entity=kategori" class="nav-link {{active_kategori}}">Kategori</a>
+                <a href="index.php?entity=anggota" class="nav-link {{active_anggota}}">Anggota</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container main-content">
+        {{flash_message}}
+        {{content}}
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>PustakaKita &bull; Sistem Manajemen Perpustakaan (Arsitektur MVVM PHP Native)</p>
+        </div>
+    </footer>
+</body>
+</html>

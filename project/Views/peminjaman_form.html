@@ -1,0 +1,46 @@
+<section class="card form-card">
+    <div class="card-header">
+        <div>
+            <h1 class="card-title">{{form_title}}</h1>
+            <p class="card-subtitle">Pilih anggota peminjam, buku yang dipinjam, dan status pengembalian.</p>
+        </div>
+    </div>
+
+    <form action="{{form_action}}" method="POST">
+        <div class="form-group">
+            <label for="anggota_id">Anggota Peminjam</label>
+            <select id="anggota_id" name="anggota_id" class="form-control" required>
+                {{anggota_options}}
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="buku_id">Buku yang Dipinjam</label>
+            <select id="buku_id" name="buku_id" class="form-control" required>
+                {{buku_options}}
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="tanggal_pinjam">Tanggal Pinjam</label>
+            <input type="date" id="tanggal_pinjam" name="tanggal_pinjam" class="form-control" value="{{tanggal_pinjam}}" required>
+        </div>
+
+        <div class="form-group">
+            <label for="tanggal_kembali">Tanggal Kembali (Opsional)</label>
+            <input type="date" id="tanggal_kembali" name="tanggal_kembali" class="form-control" value="{{tanggal_kembali}}">
+        </div>
+
+        <div class="form-group">
+            <label for="status">Status Peminjaman</label>
+            <select id="status" name="status" class="form-control" required>
+                {{status_options}}
+            </select>
+        </div>
+
+        <div class="form-actions">
+            <button type="submit" class="btn btn-primary">{{submit_label}}</button>
+            <a href="index.php?entity=peminjaman" class="btn btn-secondary">Batal</a>
+        </div>
+    </form>
+</section>

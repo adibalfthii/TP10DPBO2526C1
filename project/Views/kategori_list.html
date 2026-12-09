@@ -1,0 +1,25 @@
+<section class="card">
+    <div class="card-header">
+        <div>
+            <h1 class="card-title">Daftar Kategori Buku</h1>
+            <p class="card-subtitle">Total kategori terdaftar: <strong>{{total_count}}</strong></p>
+        </div>
+        <a href="index.php?entity=kategori&action=create" class="btn btn-primary">+ Tambah Kategori</a>
+    </div>
+
+    <div class="table-wrapper">
+        <table>
+            <thead>
+                <tr>
+                    <th>No</th>
+                    <th>Nama Kategori</th>
+                    <th>Lokasi Rak</th>
+                    <th>Aksi</th>
+                </tr>
+            </thead>
+            <tbody>
+                {{rows}}
+            </tbody>
+        </table>
+    </div>
+</section>
